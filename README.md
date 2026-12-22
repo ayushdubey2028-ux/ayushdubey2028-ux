@@ -1,21 +1,101 @@
-# 💫 About Me:
-👋 Hi, I’m Ayush Dubey!<br><br>🎓 B.Tech Computer Science Engineering (AI & ML) Student.<br><br>💻 Currently learning MERN Stack Development and Java with DSA.<br><br>🚀 Interested in Web Development, Artificial Intelligence, and Software Engineering.<br><br>🌱 Improving my programming and problem-solving skills.<br><br>🎯 Goal: To become a skilled Software Developer and build real-world projects.<br><br>🤝 Open to learning, collaboration, and internship opportunities.
+<!-- Animated Header -->
+<div align="center">
 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=200&section=header&text=Ayush%20Dubey&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=35" width="100%"/>
 
-# 💻 Tech Stack:
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=ayushdubey2028-ux&theme=radical&hide_border=false&include_all_commits=true&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=ayushdubey2028-ux&theme=radical&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=ayushdubey2028-ux&theme=radical&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
+<h2>Hi 👋, I'm Ayush Dubey</h2>
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=ayushdubey2028-ux&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+<h3>Aspiring Software Developer | B.Tech CSE (AI & ML)</h3>
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=ayushdubey2028-ux&limit=5&theme=dark&combine_all_yearly_contributions=true)
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=500&lines=Java+%7C+DSA+Learner;Exploring+MERN+Stack;Learning+AI+%26+Machine+Learning;Building+My+Developer+Journey" />
+
+<img src="https://komarev.com/ghpvc/?username=ayushdubey2028-ux&label=PROFILE+VIEWS&color=blue&style=for-the-badge"/>
+
+</div>
 
 ---
-[![](https://komarev.com/ghpvc/?username=ayushdubey2028-ux&icon=3&color=0)](https://visitcount.itsvg.in)
 
+## 👨‍💻 About Me
+
+- 🎓 B.Tech Computer Science Engineering (AI & ML)
+- 🌱 Currently learning Java and Data Structures
+- 💻 Exploring MERN Stack Development
+- 🤖 Interested in Artificial Intelligence
+- 🎯 Goal: Become a Software Engineer
+- 🚀 Working towards internships and placements
+- 📚 Believe in consistency and continuous learning
+
+---
+
+## 🛠️ Languages and Tools
+
+<div align="center">
+
+### Programming Languages
+
+<img src="https://skillicons.dev/icons?i=java,python,html,css,js" />
+
+### Tools
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,idea,mysql" />
+
+### Currently Exploring
+
+<img src="https://skillicons.dev/icons?i=react,nodejs,mongodb,express" />
+
+</div>
+
+---
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=ayushdubey2028-ux&show_icons=true&theme=tokyonight&hide_border=true"/>
+
+<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=ayushdubey2028-ux&theme=tokyonight&hide_border=true"/>
+
+<img width="50%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ayushdubey2028-ux&layout=compact&theme=tokyonight&hide_border=true"/>
+
+</div>
+
+---
+
+## 📈 Contribution Activity
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=ayushdubey2028-ux&theme=tokyo-night&hide_border=true" width="100%"/>
+
+</div>
+
+---
+
+## 🚀 My Projects
+
+- ☕ [Java Learning](https://github.com/ayushdubey2028-ux/java-learning) – My Java programming practice.
+
+---
+
+## 🤝 Let's Connect
+
+<div align="center">
+
+<a href="https://github.com/ayushdubey2028-ux">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
+### 💙 Thanks for visiting my profile!
+
+**"Consistency is the key to success."**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=100&section=footer"/>
+
+</div>
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
