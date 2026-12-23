@@ -70,15 +70,11 @@ Hey! I'm **Ayush Dubey**, a Computer Science Engineering student specializing in
 
 ---
 
-## 📈 Contribution Activity
+<h2 align="center">📊 Contribution Activity</h2>
 
-<div align="center">
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=ayushdubey2028-ux&bg_color=020024&color=00D9FF&line=0077B6&point=FFFFFF&area=true&hide_border=true" />
-
-</div>
-
----
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ayushdubey2028-ux&theme=react-dark&bg_color=0D1117&color=00BFFF&line=00BFFF&point=FFFFFF&area=true&hide_border=true" width="100%" />
+</p>
 
 ## 🐍 Watch My Contributions Get Eaten!
 
