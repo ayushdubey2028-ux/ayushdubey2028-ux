@@ -1,4 +1,6 @@
-<!-- ========== DARK BLUE PREMIUM GITHUB PROFILE ========== -->
+<p align="center">
+  <img src="github-banner.png" width="100%" />
+</p>
 
 <div align="center">
 
