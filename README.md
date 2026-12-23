@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="github-banner.png" width="100%" />
+  <img src="./WhatsApp%20image%202026-12-23%20at%202.11.35%20pm.jpeg" width="100%" />
 </p>
 
 <div align="center">
