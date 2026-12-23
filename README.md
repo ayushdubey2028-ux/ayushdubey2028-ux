@@ -1,8 +1,6 @@
 <p align="center">
-  <img src="WhatsApp Image 2026-12-23 at 2.11.35 PM.jpeg width="100%" />
+  <img src="https://raw.githubusercontent.com/ayushdubey2028-ux/ayushdubey2028-ux/main/WhatsApp%20Image%202026-12-23%20at%202.11.35%20PM.jpeg" width="100%" />
 </p>
-
-<div align="center">
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020024,50:003B73,100:00B4D8&height=220&section=header&text=AYUSH%20DUBEY&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=SOFTWARE%20DEVELOPER%20IN%20PROGRESS&descSize=16&descAlignY=58&animation=fadeIn" />
 
