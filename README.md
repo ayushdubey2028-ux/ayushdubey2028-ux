@@ -73,7 +73,7 @@ Hey! I'm **Ayush Dubey**, a Computer Science Engineering student specializing in
 <h2 align="center">📊 Contribution Activity</h2>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ayushdubey2028-ux&theme=react-dark&bg_color=0D1117&color=00BFFF&line=00BFFF&point=FFFFFF&area=true&hide_border=true" width="100%" />
+  <img src="https://ghchart.rshah.org/00BFFF/ayushdubey2028-ux" width="100%" />
 </p>
 
 ## 🐍 Watch My Contributions Get Eaten!
