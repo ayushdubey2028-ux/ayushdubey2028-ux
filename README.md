@@ -125,3 +125,29 @@ Hey! I'm **Ayush Dubey**, a Computer Science Engineering student specializing in
 </div>
 
 ---
+---
+
+## 🚀 Featured Projects
+### ☕ Java Learning
+- Learning Java from basics to advanced.
+- Practicing loops, patterns, OOP and DSA.
+- [View Repository](https://github.com/ayushdubey2028-ux/java-learning)
+
+### 🌐 My HTML Project
+- Practicing HTML and web development.
+- [View Repository](https://github.com/ayushdubey2028-ux/my-html-project)
+- ### 📚 Java Learning Journey
+- Documenting my daily Java programming progress.
+- Improving problem-solving skills.
+- [View Repository](https://github.com/ayushdubey2028-ux/java-learning-journey)
+- ---
+
+## 📫 Connect With Me
+
+- 💼 LinkedIn: [My LinkedIn](YOUR_LINKEDIN_URL)
+- 💻 GitHub: [My GitHub](https://github.com/ayushdubey2028-ux)
+  - - 📧 Email: ayushdubey2028@gmail.com
+
+---
+
+⭐ Thanks for visiting my profile!
