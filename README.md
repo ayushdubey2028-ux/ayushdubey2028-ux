@@ -144,9 +144,9 @@ Hey! I'm **Ayush Dubey**, a Computer Science Engineering student specializing in
 
 ## 📫 Connect With Me
 
-- 💼 LinkedIn: [My LinkedIn](YOUR_LINKEDIN_URL)
-- 💻 GitHub: [My GitHub](https://github.com/ayushdubey2028-ux)
-  - - 📧 Email: ayushdubey2028@gmail.com
+- 💼 LinkedIn: [My LinkedIn](https://www.linkedin.com/in/ayush-dubey-683197324?utm_source=share_via&utm_content=profile&utm_medium=member_android)
+- 💻 GitHub: [My Github](https://github.com/ayushdubey2028-ux)
+- 📧 Email: [My Gmail](ayushdubey2028@gmail.com)
 
 ---
 
